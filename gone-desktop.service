@@ -1,0 +1,6 @@
+# sparkd unit: start the Gone Desktop graphical session on boot.
+name=gone-desktop
+cmd=/bin/gone-desktop
+args=
+enable=true
+restart=true
